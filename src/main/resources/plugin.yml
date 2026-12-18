@@ -1,0 +1,5 @@
+name: NoCrystalCraft
+version: 1.0.0
+main: dev.nocrystal.NoCrystalCraftPlugin
+api-version: '1.21'
+description: Запрещает крафт кристаллов энда. Существующие кристаллы остаются в игре.
